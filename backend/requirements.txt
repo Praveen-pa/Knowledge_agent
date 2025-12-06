@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pillow
+pytesseract
+sentence-transformers
+numpy
+psycopg2-binary
+requests
+python-multipart
